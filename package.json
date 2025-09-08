@@ -1,0 +1,28 @@
+{
+  "name": "shashankpandey-web/my-db-package",
+  "version": "1.0.0",
+  "description": "A common database package for my microservices.",
+  "main": "src/index.js",
+
+ "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-github-username/my-db-package.git"
+  },
+  "keywords": [
+    "database",
+    "common",
+    "microservices"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "^6.5.0" 
+  }
+}
